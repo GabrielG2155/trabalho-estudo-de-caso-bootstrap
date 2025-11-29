@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
+    <link rel="shortcut icon" href="../img/logo_upf.png">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Página Principal</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark py-3">
+            <div class="container-fluid">
+                <a class="navbar-brand text-danger" href="index.html">Gamerverse Events</a>
+                <button class="navbar-toggler btn-outline-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon text-light"></span>
+                </button>   
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cadastrar_evento.html">Cadastrar evento</a></li>
+                        <li class="nav-item"><a class="nav-link" href="fazer_inscricao.html">Inscrições</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="bg-dark">
+        <section class="w-100 banner d-flex align-items-center">
+            <div class="container d-flex justify-content-between align-items-center">
+                <h1 class="text-primary font-900">Eventos Games</h1>
+                <h1 class="text-danger font-900">2025</h1>
+            </div>
+        </section>
+
+        <div class="row w-100 d-flex justify-content-center pt-3 pb-3 bg-warning">
+            <h1 class="titulo text-center text-light">EVENTOS</h1>
+        </div>
+
+        <section class="container container-eventos pt-5 bg-dark">
+
+            <!-- ORDENAR -->
+            <div class="d-flex justify-content-center mb-5">
+                <select id="ordenar-eventos" class="form-select w-auto">
+                    <option value="data-asc">Data mais próxima</option>
+                    <option value="data-desc">Data mais distante</option>
+                    <option value="titulo-asc">Título A-Z</option>
+                    <option value="titulo-desc">Título Z-A</option>
+                </select>
+            </div>
+
+            <!-- PESQUISA -->
+            <div class="mb-4">
+                <form class="d-flex" role="search" onsubmit="event.preventDefault()">
+                    <input id="campo-pesquisa" class="form-control me-2" type="search" placeholder="Pesquisar evento">
+                </form>
+            </div>
+
+            <!-- BOTÕES FAVORITOS (ADICIONADO) -->
+            <div class="mb-4 d-flex gap-2">
+                <button id="btn-ver-favoritos" class="btn btn-warning w-100">⭐ Ver Favoritos</button>
+                <button id="btn-ver-todos" class="btn btn-secondary w-100">Ver Todos</button>
+            </div>
+
+            <!-- LISTA DE EVENTOS -->
+            <div id="lista-eventos" class="row">
+                
+                <!-- EVENTO 1 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent"
+                    data-id="1"
+                    data-titulo="BGS 2025"
+                    data-inicio="2025-10-08T10:00:00">
+
+                    <div class="card-body laranja">
+                        <img class="img-evento" src="../img/evento1.jpg" alt="Evento 01">
+
+                        <h3 class="text-light">BGS 2025</h3>
+
+                        <p class="text-warning" data-contador="2025-10-08T10:00:00"></p>
+
+                        <p class="text-light">
+                            A maior feira de games da América Latina!
+                        </p>
+
+                        <button class="btn btn-outline-warning btn-favorito mb-2">☆ Favoritar</button>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <a href="https://www.brasilgameshow.com.br/" target="_blank" class="btn btn-info me-2">Detalhes</a>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EVENTO 2 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent"
+                    data-id="2"
+                    data-titulo="CCXP"
+                    data-inicio="2025-12-05T09:00:00">
+
+                    <div class="card-body rosa">
+                        <img class="img-evento" src="../img/evento2.jpg" alt="Evento 02">
+
+                        <h3 class="text-light">CCXP</h3>
+
+                        <p class="text-warning" data-contador="2025-12-05T09:00:00"></p>
+
+                        <p class="text-warning">
+                            O maior festival de cultura pop do mundo!
+                        </p>
+
+                        <button class="btn btn-outline-warning btn-favorito mb-2">☆ Favoritar</button>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <a href="https://www.ccxp.com.br/" target="_blank" class="btn btn-info me-2">Detalhes</a>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EVENTO 3 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent"
+                    data-id="3"
+                    data-titulo="Gamescom Latam"
+                    data-inicio="2025-06-27T09:00:00">
+
+                    <div class="card-body roxo">
+                        <img class="img-evento" src="../img/evento3.jpg" alt="Evento 03">
+
+                        <h3 class="text-light">Gamescom Latam</h3>
+
+                        <p class="text-warning" data-contador="2025-06-27T09:00:00"></p>
+
+                        <p class="text-light">
+                            O maior evento profissional de games da América Latina!
+                        </p>
+
+                        <button class="btn btn-outline-warning btn-favorito mb-2">☆ Favoritar</button>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <a href="https://latam.gamescom.global/pt/" target="_blank" class="btn btn-info me-2">Detalhes</a>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EVENTO 4 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent"
+                    data-id="4"
+                    data-titulo="Retrocon"
+                    data-inicio="2025-09-15T10:00:00">
+
+                    <div class="card-body azul_escuro">
+                        <img class="img-evento" src="../img/evento4.jpg" alt="Evento 04">
+
+                        <h3 class="text-light">Retrocon</h3>
+
+                        <p class="text-warning" data-contador="2025-09-15T10:00:00"></p>
+
+                        <p class="text-warning">
+                            O maior encontro de videogames clássicos do Brasil.
+                        </p>
+
+                        <button class="btn btn-outline-warning btn-favorito mb-2">☆ Favoritar</button>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <a href="https://retrocon.com.br/" target="_blank" class="btn btn-info me-2">Detalhes</a>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white d-flex justify-content-center py-3">
+        <p>Gamerverse</p>
+    </footer>
+
+</body>
+</html>
+
+
+<script src="../js/index.js"></script>
